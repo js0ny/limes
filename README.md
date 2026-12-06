@@ -86,6 +86,12 @@ limes --backend ibus set xkb:us::eng
 IBus does not support `toggle`. `--mode` is only supported by
 `fcitx5-rime`.
 
+## Permission
+
+Make sure you grant corresponded D-Bus permission if you are using inside any sandbox solution like Flatpak or Bubblewrap 
+
+- For fcitx5 backend: `org.fcitx.Fcitx5`
+
 ## im-select compatibility
 
 Use [config file](#Config File) to define the default behaviour
